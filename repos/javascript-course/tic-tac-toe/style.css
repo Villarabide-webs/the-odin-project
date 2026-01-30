@@ -1,0 +1,79 @@
+/* ===== RESET BÁSICO ===== */
+* {
+  margin: 0;               /* Eliminamos márgenes por defecto */
+  padding: 0;              /* Eliminamos padding por defecto */
+  box-sizing: border-box;  /* Incluye padding y borde en el tamaño */
+}
+
+/* ===== BODY ===== */
+body {
+  font-family: Arial, Helvetica, sans-serif; /* Fuente legible */
+  background-color: #f3f4f6;                 /* Fondo gris claro */
+  display: flex;                             /* Flex para centrar */
+  justify-content: center;                   /* Centrado horizontal */
+  align-items: center;                       /* Centrado vertical */
+  height: 100vh;                             /* Altura completa */
+}
+
+/* ===== CONTENEDOR PRINCIPAL ===== */
+.app {
+  background-color: white;   /* Fondo blanco */
+  padding: 30px;             /* Espacio interno */
+  border-radius: 12px;       /* Bordes redondeados */
+  text-align: center;        /* Texto centrado */
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1); /* Sombra suave */
+  width: 320px;              /* Ancho fijo */
+}
+
+/* ===== TÍTULO ===== */
+h1 {
+  margin-bottom: 10px; /* Espacio inferior */
+}
+
+/* ===== MENSAJE ===== */
+#message {
+  margin-bottom: 20px; /* Espacio inferior */
+  font-weight: bold;   /* Texto en negrita */
+}
+
+/* ===== TABLERO ===== */
+.board {
+  display: grid;                       /* Usamos Grid */
+  grid-template-columns: repeat(3, 1fr); /* 3 columnas iguales */
+  gap: 10px;                           /* Espacio entre celdas */
+  margin-bottom: 20px;                /* Espacio inferior */
+}
+
+/* ===== CELDAS ===== */
+.cell {
+  width: 80px;              /* Ancho */
+  height: 80px;             /* Alto */
+  background-color: #e5e7eb;/* Fondo gris */
+  display: flex;            /* Flex para centrar contenido */
+  justify-content: center;  /* Centrado horizontal */
+  align-items: center;      /* Centrado vertical */
+  font-size: 2rem;          /* Tamaño del símbolo */
+  cursor: pointer;          /* Cursor de mano */
+  border-radius: 8px;       /* Bordes redondeados */
+}
+
+/* Hover solo si la celda está vacía */
+.cell:hover {
+  background-color: #d1d5db;
+}
+
+/* ===== BOTÓN ===== */
+button {
+  padding: 10px 20px;      /* Espaciado interno */
+  border: none;            /* Sin borde */
+  border-radius: 8px;      /* Bordes redondeados */
+  background-color: #2563eb; /* Azul */
+  color: white;            /* Texto blanco */
+  font-weight: bold;       /* Negrita */
+  cursor: pointer;         /* Cursor de mano */
+}
+
+/* Hover del botón */
+button:hover {
+  background-color: #1e40af;
+}

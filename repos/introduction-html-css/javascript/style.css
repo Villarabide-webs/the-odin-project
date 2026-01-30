@@ -1,0 +1,21 @@
+
+body{
+background-color: rgb(0, 0, 103);
+}
+
+.info{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    background-color: yellow;
+    align-items: center;
+    align-content: center;
+}
+
+.info-text{
+    font-size: 24px;
+    font-weight: bold;
+
+
+}
+

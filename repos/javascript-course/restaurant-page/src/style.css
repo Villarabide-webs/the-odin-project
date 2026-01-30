@@ -1,0 +1,42 @@
+/* Reset básico */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Body general */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f4f4f4;
+}
+
+/* Header */
+header {
+  background-color: #333;
+  padding: 15px;
+}
+
+/* Navegación */
+nav {
+  display: flex;
+  gap: 10px;
+}
+
+/* Botones */
+nav button {
+  padding: 8px 16px;
+  background-color: #555;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+nav button:hover {
+  background-color: #777;
+}
+
+/* Contenido */
+#content {
+  padding: 30px;
+}

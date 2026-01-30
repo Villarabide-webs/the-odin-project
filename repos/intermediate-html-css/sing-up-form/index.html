@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp Form </title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    
+    <div class="container">
+        
+    <!-- ===== COLUMNA IZQUIERDA (IMAGEN) ===== -->
+        <div class="image-sidebar">
+
+            <div class="logo">
+
+                <img src="images/odin-icon.svg" alt="Odin Logo">
+
+                <h1>ODIN</h1>
+            </div>
+            
+            <p class="credit">
+                Photo by <a href="#" target="_blank">Autor</a> on Unsplash
+            </p>  
+        </div>
+    
+    
+    <!-- ===== COLUMNA DERECHA (FORMULARIO) ===== -->    
+        <div class="fomr-section">
+
+            <p class="intro">
+                Esto no es un servicio real, simplemente es una prueba para 
+                realizar un formulario de darse de alta
+            </p>
+
+
+
+            <form action="#" method="post">
+                <fieldset>
+                    <div class="form-grid">
+
+                        <div class="input-group">
+                            <label for="first-name">FIRST NAME</label>
+                            <input type="text" id="first-name" name="first-name" required>
+
+                        </div>
+
+                        <div class="input-group">
+                            <label for="last-name">LAST NAME</label>
+                            <input type="text" id="last-name" name="last-name" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="email">EMAIL</label>
+                            <input type="email" name="email" id="email" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="phone">PHONE NUMBER</label>
+                            <input type="tel" name="number" id="number">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="pasword">PASWORD</label>
+                            <input type="password" id="pasword" name="pasword" required>
+                        </div>
+
+                        <div class="input-group">
+                            <label for="confirm-pasword">COFNFIRM PASWORD</label>
+                            <input type="password" name="confirm-pasword" id="confirm-pasword" required>
+                        </div>
+                        
+                    </div>
+                </fieldset>
+
+                <button type="submit">Create Account</button>
+
+                <p class="login-text">
+                    Already have an account <a href="#">Log in</a>
+                </p>
+            </form>
+
+        </div>
+    </div>
+</body>
+</html>

@@ -1,0 +1,272 @@
+/* ================================
+   RESET GLOBAL
+   ================================ */
+
+/* Quitamos márgenes y paddings por defecto del navegador */
+* {
+  margin: 0;
+  padding: 0;
+
+  /* Hace que el tamaño incluya padding y borde */
+  box-sizing: border-box;
+}
+
+/* ================================
+   BODY
+   ================================ */
+
+body {
+  /* Fuente base del proyecto */
+  font-family: Arial, Helvetica, sans-serif;
+
+  /* Altura completa de la pantalla */
+  height: 100vh;
+}
+
+/* ================================
+   CONTENEDOR PRINCIPAL
+   ================================ */
+
+.container {
+  /* Dos columnas una al lado de otra */
+  display: flex;
+
+  /* Ocupa toda la altura disponible */
+  height: 100%;
+}
+
+/* ================================
+   COLUMNA IZQUIERDA (IMAGEN)
+   ================================ */
+
+.image-sidebar {
+  /* Ocupa la mitad del ancho */
+  flex: 1;
+
+  /* Imagen de fondo */
+  background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee");
+
+  /* La imagen cubre todo el contenedor */
+  background-size: cover;
+
+  /* Imagen centrada */
+  background-position: center;
+
+  /* Evita repetición */
+  background-repeat: no-repeat;
+
+  /* Necesario para posicionar elementos internos */
+  position: relative;
+
+  /* Texto blanco sobre la imagen */
+  color: white;
+}
+
+/* ================================
+   LOGO (ODIN)
+   ================================ */
+
+.logo {
+  /* Alineación horizontal */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  /* Espacio entre logo y texto */
+  gap: 15px;
+
+  /* Fondo oscuro semitransparente */
+  background-color: rgba(0, 0, 0, 0.6);
+
+  /* Espaciado interno */
+  padding: 20px;
+
+  /* Bajamos el logo desde arriba */
+  margin-top: 200px;
+}
+
+/* Tamaño del logo */
+.logo img {
+  width: 80px;
+}
+
+/* Texto ODIN */
+.logo h1 {
+  font-size: 64px;
+  letter-spacing: 4px;
+}
+
+/* ================================
+   CRÉDITOS DE LA IMAGEN
+   ================================ */
+
+.credit {
+  /* Posición absoluta respecto a image-sidebar */
+  position: absolute;
+
+  /* Pegado abajo */
+  bottom: 10px;
+
+  /* Ocupa todo el ancho */
+  width: 100%;
+
+  /* Texto centrado */
+  text-align: center;
+
+  /* Tamaño pequeño */
+  font-size: 14px;
+}
+
+/* Enlace del autor */
+.credit a {
+  color: white;
+  text-decoration: underline;
+}
+
+/* ================================
+   COLUMNA DERECHA (FORMULARIO)
+   ================================ */
+
+.form-section {
+  /* Ocupa la otra mitad */
+  flex: 1;
+
+  /* Fondo gris claro */
+  background-color: #f9fafb;
+
+  /* Espaciado */
+  padding: 40px;
+
+  /* Texto centrado */
+  text-align: center;
+}
+
+/* ================================
+   TEXTO INTRODUCTORIO
+   ================================ */
+
+.intro {
+  font-size: 18px;
+  font-weight: bold;
+
+  /* Centrado del bloque */
+  margin: 0 auto 40px;
+
+  max-width: 500px;
+  line-height: 1.4;
+}
+
+/* ================================
+   FORMULARIO
+   ================================ */
+
+form {
+  /* Fondo blanco */
+  background-color: white;
+
+  /* Espaciado interno */
+  padding: 30px;
+
+  /* Sombra suave */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Quitamos borde por defecto del fieldset */
+fieldset {
+  border: none;
+}
+
+/* ================================
+   GRID DE INPUTS
+   ================================ */
+
+.form-grid {
+  /* Layout en dos columnas */
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+
+  /* Espacio entre inputs */
+  gap: 20px;
+}
+
+/* ================================
+   INPUT GROUP
+   ================================ */
+
+.input-group {
+  display: flex;
+  flex-direction: column;
+}
+
+/* Labels */
+.input-group label {
+  font-size: 12px;
+  letter-spacing: 1px;
+  margin-bottom: 5px;
+}
+
+/* Inputs */
+.input-group input {
+  padding: 8px;
+  border: 1px solid rgb(193, 190, 190);
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+/* ================================
+   INPUT ACTIVO
+   ================================ */
+
+.input-group input:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 4px rgba(37, 99, 235, 0.5);
+}
+
+/* ================================
+   INPUT INVÁLIDO
+   ================================ */
+
+.input-group input:invalid {
+  border-color: red;
+}
+
+/* ================================
+   BOTÓN
+   ================================ */
+
+button {
+  margin-top: 30px;
+  padding: 12px 30px;
+
+  /* Color principal Odin */
+  background-color: #596d48;
+  color: white;
+
+  border-radius: 6px;
+  border: none;
+
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Hover del botón */
+button:hover {
+  background-color: #475a39;
+}
+
+/* ================================
+   TEXTO LOGIN
+   ================================ */
+
+.login-text {
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+.login-text a {
+  color: #596d48;
+  font-weight: bold;
+  text-decoration: none;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Piedra, Papel o Tijera</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>PIEDRA · PAPEL · TIJERAS</h1>
+
+  <!-- BOTONES DEL JUEGO -->
+  <div id="game-buttons">
+    <button class="game-btn" data-choice="piedra">🪨</button>
+    <button class="game-btn" data-choice="papel">📄</button>
+    <button class="game-btn" data-choice="tijeras">✂️</button>
+  </div>
+
+  <!-- RESULTADOS -->
+  <div id="results">
+    <p id="round-result">Elige una opción para empezar</p>
+    <p id="score">Jugador: 0 | Máquina: 0</p>
+    <p id="winner"></p>
+  </div>
+
+  <button id="reset">Reiniciar partida</button>
+
+  <!-- HISTORIAL -->
+  <div id="history">
+    <h3>Historial de rondas</h3>
+    <ul id="history-list"></ul>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+body{
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.para,
+.small-para {
+  color: hsl(0, 0%, 0%);
+  font-weight: 800;
+}
+
+.para {
+  font-size: 22px;
+}
+
+.button {
+  background-color: rgb(255, 255, 255);
+  color: rgb(0, 0, 0);
+  font-size: 20px;
+}
+
+div.text {
+  color: rgb(0, 0, 0);
+  font-weight: 100;
+  font-size: 22px;
+}
+
+/* ---- SOLUCIÓN ---- */
+
+/* Resolver small-para aplicando orden de cascada */
+.small-para {
+  font-size: 14px;
+  font-weight: 800;
+}
+
+/* Resolver conflicto del botón confirm utilizando ID (más específico) */
+#confirm-button {
+  background: green;
+  color: white;
+  font-weight: bold;
+}
+
+/* Resolver estilo del child aumentando especificidad */
+div .child {
+  color: rgb(0, 0, 0);
+  font-weight: 800;
+  font-size: 14px;
+}

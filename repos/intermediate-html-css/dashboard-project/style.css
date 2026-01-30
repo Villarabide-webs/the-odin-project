@@ -1,0 +1,201 @@
+/* ================================
+   RESET BÁSICO
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ================================
+   BODY
+================================ */
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #e5e7eb;
+  height: 100vh;
+}
+
+/* ================================
+   DASHBOARD LAYOUT GENERAL
+================================ */
+
+.dashboard {
+  display: grid;
+  grid-template-columns: 250px 1fr; /* sidebar + contenido */
+  height: 100vh;
+}
+
+/* ================================
+   SIDEBAR
+================================ */
+
+.sidebar {
+  background-color: #1f2933;
+  color: white;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.sidebar nav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.sidebar li {
+  cursor: pointer;
+  font-size: 16px;
+}
+
+/* navegación secundaria */
+.sidebar nav.settings {
+  margin-top: auto; /* 👈 empuja abajo */
+}
+
+/* ================================
+   MAIN (derecha)
+================================ */
+
+.main {
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+/* ================================
+   HEADER
+================================ */
+
+.header {
+  background-color: white;
+  padding: 20px 30px;
+}
+
+/* fila superior */
+.header-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* buscador */
+.search {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.search input {
+  padding: 8px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  width: 250px;
+}
+
+/* usuario */
+.user-info {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.user-info img {
+  width: 40px;        /* tamaño máximo */
+  height: 40px;
+  border-radius: 50%;
+  object-fit: cover;  /* evita deformación */
+}
+
+/* fila inferior */
+.header-bottom {
+  margin-top: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* botones */
+.actions {
+  display: flex;
+  gap: 15px;
+}
+
+.actions button {
+  background-color: #596d48;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.actions button:hover {
+  background-color: #475a39;
+}
+
+/* ================================
+   MAIN CONTENT (PROJECTS + SIDE)
+================================ */
+
+/* 🔥 AQUÍ CAMBIAS EL COLOR DE FONDO 🔥 */
+.main-content {
+  background-color: rgb(192, 192, 192); /* <-- CAMBIA ESTE COLOR */
+  padding: 30px;
+
+  display: grid;
+  grid-template-columns: 3fr 1fr; /* izquierda grande / derecha pequeña */
+  gap: 30px;
+}
+
+/* ================================
+   PROJECTS
+================================ */
+
+.projects h2 {
+  margin-bottom: 15px;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background-color: white;
+  font-weight: bold;
+  padding: 20px;
+  border-left: 6px solid #596d48;
+  border-radius: 8px;
+}
+
+/* ================================
+   ANNOUNCEMENTS & TRENDING
+================================ */
+.announcements{
+    margin-bottom: 20px;
+}
+.announcements h2,
+.trending h2 {
+  margin-bottom: 15px;
+}
+
+.box {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
